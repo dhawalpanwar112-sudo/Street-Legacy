@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Apex Horizon — Open World Extreme Racing",
+  "description": "An open-world 3D car racing game featuring dynamic weather, day/night cycles, realistic vehicle physics, deep car customization, AI opponents, and full desktop, mobile, and PWA support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
